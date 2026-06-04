@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: legendary-aarav-e33652d0cb-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: legendary-aarav-e33652d0cb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
